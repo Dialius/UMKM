@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar - Roblox Style</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="bg-blocks">
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+        <div class="bg-block"></div>
+    </div>
+
+    <div class="register-container">
+        <div class="title">
+            <h1>DAFTAR DAN BERSENANG-SENAGLAH!</h1>
+        </div>
+
+        <div id="error-message" class="error-message"></div>
+        <div id="success-message" class="success-message"></div>
+
+        <form id="registerForm">
+            <div class="form-group">
+                <label>Tanggal lahir</label>
+                <div class="date-group">
+                    <select id="day" name="day" required>
+                        <option value="">Hari</option>
+                    </select>
+                    <select id="month" name="month" required>
+                        <option value="">Bulan</option>
+                    </select>
+                    <select id="year" name="year" required>
+                        <option value="">Tahun</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="username">Nama pengguna</label>
+                <input type="text" id="username" name="username" placeholder="Jangan gunakan namamu yang sebenarnya" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Minimal 8 karakter" required>
+            </div>
+
+            <div class="form-group">
+                <label>Gender (opsional)</label>
+                <div class="gender-group">
+                    <button type="button" class="gender-option" data-gender="female">
+                        <span class="gender-icon">♀</span>
+                    </button>
+                    <button type="button" class="gender-option" data-gender="male">
+                        <span class="gender-icon">♂</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="terms">
+                Dengan mengklik Daftar, kamu menyetujui <a href="#" onclick="showTerms()">Ketentuan Penggunaan</a>, termasuk klausul arbitrase dan kamu memahami <a href="#" onclick="showPrivacy()">Kebijakan Privasi</a>
+            </div>
+
+            <button type="submit" class="register-btn" id="registerBtn" disabled>
+                Daftar
+            </button>
+        </form>
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>

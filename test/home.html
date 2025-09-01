@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce App</title>
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="search-container">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Minuman" class="search-input">
+                    <span class="search-text">Search</span>
+                </div>
+            </div>
+            <div class="header-icons">
+                <i class="fas fa-shopping-cart"></i>
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Menu Navigation -->
+    <section class="menu-section">
+        <div class="menu-container">
+            <div class="menu-item">
+                <i class="fas fa-utensils"></i>
+                <span>Pesanan</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-ticket-alt"></i>
+                <span>Voucher</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-comments"></i>
+                <span>Pesan</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-heart"></i>
+                <span>Favorit</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Alamat</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-history"></i>
+                <span>Riwayat</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-gift"></i>
+                <span>Bonus</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-credit-card"></i>
+                <span>PayLater</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-shield-alt"></i>
+                <span>Asuransi</span>
+            </div>
+            <div class="menu-item">
+                <i class="fas fa-store"></i>
+                <span>UMKM Mall</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Slider -->
+    <section class="promo-section">
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide active">
+                    <img src="/home/img/promo-vichy.jpg" alt="Promo 1">
+                </div>
+                <div class="slide">
+                    <img src="https://via.placeholder.com/350x150/87CEEB/000000?text=PROMO+2" alt="Promo 2">
+                </div>
+                <div class="slide">
+                    <img src="https://via.placeholder.com/350x150/FFB6C1/000000?text=PROMO+3" alt="Promo 3">
+                </div>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Flash Sale -->
+    <section class="flash-sale-section">
+        <div class="flash-sale-container">
+            <div class="flash-sale-header">
+                <h2 class="flash-sale-title">F<i class="fas fa-bolt"></i>ash Sale</h2>
+                <div class="flash-sale-timer">
+                    <span id="hours">12</span>:
+                    <span id="minutes">34</span>:
+                    <span id="seconds">56</span>
+                </div>
+            </div>
+            <div class="flash-sale-products">
+                <div class="flash-product">
+                    <div class="product-image">
+                        <img src="/home/img/Ventela-brown.jpg" alt="Ventela new public brown">
+                        <div class="discount-badge">-50%</div>
+                        <div class="sold-bar">
+                            <div class="sold-progress" style="width: 60%"></div>
+                        </div>
+                    </div>
+                    <div class="product-price">Rp65.000</div>
+                </div>
+                <div class="flash-product">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/80x80/8B4513/FFFFFF?text=P2" alt="Product 2">
+                        <div class="discount-badge">-25%</div>
+                        <div class="sold-bar">
+                            <div class="sold-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    <div class="product-price">Rp273.500</div>
+                </div>
+                <div class="flash-product">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/80x80/000000/FFFFFF?text=P3" alt="Product 3">
+                        <div class="discount-badge">-30%</div>
+                        <div class="sold-bar">
+                            <div class="sold-progress" style="width: 40%"></div>
+                        </div>
+                    </div>
+                    <div class="product-price">Rp895.628</div>
+                </div>
+                <div class="flash-product">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/80x80/87CEEB/000000?text=P4" alt="Product 4">
+                        <div class="discount-badge">-15%</div>
+                        <div class="sold-bar">
+                            <div class="sold-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="product-price">Rp28.300</div>
+                </div>
+                <div class="flash-product">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/80x80/DC143C/FFFFFF?text=P5" alt="Product 5">
+                        <div class="discount-badge">-45%</div>
+                        <div class="sold-bar">
+                            <div class="sold-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    <div class="product-price">Rp8.500</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories-section">
+        <div class="categories-container">
+            <div class="category-item active" data-category="all">All</div>
+            <div class="category-item" data-category="makanan">Makanan</div>
+            <div class="category-item" data-category="minuman">Minuman</div>
+            <div class="category-item" data-category="pakaian">Pakaian</div>
+            <div class="category-item" data-category="kecantikan">Kecantikan</div>
+            <div class="category-item" data-category="olahraga">Olahraga</div>
+            <div class="category-item" data-category="otomotif">Otomotif</div>
+            <div class="category-item" data-category="sepatu">Sepatu</div>
+            <div class="category-item" data-category="elektronik">Elektronik</div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="products-grid">
+            <div class="product-card" data-category="makanan">
+                <div class="product-image-container">
+                    <img src="/home/img/corn-chip.jpg" alt="Corn Chip">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Corn Chip</h3>
+                    <p class="product-price">Rp12.500</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="makanan">
+                <div class="product-image-container">
+                    <img src="img/abon-ayam.jpg" alt="Abon Ayam">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Abon Ayam</h3>
+                    <p class="product-price">Rp16.500</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="minuman">
+                <div class="product-image-container">
+                    <img src="https://via.placeholder.com/150x120/F5F5DC/000000?text=Yakult" alt="Yakult">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Yakult</h3>
+                    <p class="product-price">Rp24.700</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="sepatu">
+                <div class="product-image-container">
+                    <img src="https://via.placeholder.com/150x120/F0F8FF/000000?text=Ventela+Shoes" alt="Ventela x Chicco Jerico">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ventela x Chicco Jerico</h3>
+                    <p class="product-price">Rp319.530</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="makanan">
+                <div class="product-image-container">
+                    <img src="https://via.placeholder.com/150x120/8B4513/FFFFFF?text=Congklak+Kayu" alt="Congklak Kayu Asli">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Congklak Kayu Asli</h3>
+                    <p class="product-price">Rp41.279</p>
+                </div>
+            </div>
+            <div class="product-card" data-category="kecantikan">
+                <div class="product-image-container">
+                    <img src="https://via.placeholder.com/150x120/98FB98/000000?text=Herborist" alt="Herborist Juice For Skin">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Herborist Juice For Skin Premium Face Wash Collection</h3>
+                    <p class="product-price">Rp47.279</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="home.js"></script>
+</body>
+</html>

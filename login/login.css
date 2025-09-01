@@ -1,0 +1,298 @@
+    * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Colorful background blocks */
+        .bg-blocks {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            opacity: 0.7;
+        }
+
+        .bg-block {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+        }
+
+        .bg-block:nth-child(1) { background: #ff6b6b; top: 10%; left: 5%; transform: rotate(15deg); }
+        .bg-block:nth-child(2) { background: #4ecdc4; top: 15%; left: 85%; transform: rotate(-20deg); }
+        .bg-block:nth-child(3) { background: #45b7d1; top: 60%; left: 10%; transform: rotate(30deg); }
+        .bg-block:nth-child(4) { background: #f9ca24; top: 70%; right: 15%; transform: rotate(-15deg); }
+        .bg-block:nth-child(5) { background: #6c5ce7; bottom: 20%; left: 20%; transform: rotate(25deg); }
+        .bg-block:nth-child(6) { background: #fd79a8; bottom: 30%; right: 25%; transform: rotate(-10deg); }
+        .bg-block:nth-child(7) { background: #00b894; top: 25%; left: 50%; transform: rotate(40deg); }
+        .bg-block:nth-child(8) { background: #e17055; bottom: 40%; left: 60%; transform: rotate(-25deg); }
+
+        .register-container {
+            background: rgba(30, 30, 30, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            padding: 40px;
+            width: 450px;
+            max-width: 90%;
+            position: relative;
+            z-index: 2;
+            animation: slideIn 0.8s ease-out;
+            color: white;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .title {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .title h1 {
+            color: white;
+            font-size: 1.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e0e0e0;
+            font-weight: 500;
+            font-size: 0.95em;
+        }
+
+        .date-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .date-group select {
+            flex: 1;
+        }
+
+        select, input {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #555;
+            border-radius: 8px;
+            font-size: 16px;
+            background: rgba(40, 40, 40, 0.8);
+            color: white;
+            transition: all 0.3s ease;
+        }
+
+        select:focus, input:focus {
+            outline: none;
+            border-color: #00A2FF;
+            background: rgba(50, 50, 50, 0.9);
+            box-shadow: 0 0 10px rgba(0, 162, 255, 0.3);
+        }
+
+        select option {
+            background: #333;
+            color: white;
+        }
+
+        input::placeholder {
+            color: #999;
+            font-style: italic;
+        }
+
+        .gender-group {
+            display: flex;
+            gap: 0;
+            border: 2px solid #555;
+            border-radius: 8px;
+            overflow: hidden;
+            background: rgba(40, 40, 40, 0.8);
+        }
+
+        .gender-option {
+            flex: 1;
+            padding: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+            background: transparent;
+            color: white;
+            font-size: 16px;
+            position: relative;
+        }
+
+        .gender-option:hover {
+            background: rgba(60, 60, 60, 0.8);
+        }
+
+        .gender-option.selected {
+            background: #00A2FF;
+            color: white;
+        }
+
+        .gender-option[data-gender="female"].selected {
+            background: #FF69B4; /* Pink */
+            color: white;
+        }
+        .gender-option[data-gender="male"].selected {
+            background: #007BFF; /* Biru */
+            color: white;
+        }
+
+        .gender-option::before {
+            content: '';
+            position: absolute;
+            right: 0;
+            top: 20%;
+            height: 60%;
+            width: 1px;
+            background: #555;
+        }
+
+        .gender-option:last-child::before {
+            display: none;
+        }
+
+        .gender-icon {
+            font-size: 24px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .terms {
+            margin-bottom: 25px;
+            font-size: 0.9em;
+            color: #ccc;
+            line-height: 1.5;
+        }
+
+        .terms a {
+            color: #4A9EFF;
+            text-decoration: none;
+        }
+
+        .terms a:hover {
+            text-decoration: underline;
+        }
+
+        .register-btn {
+            width: 100%;
+            padding: 15px;
+            background: #888;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .register-btn:hover:not(:disabled) {
+            background: #999;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .register-btn:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .register-btn.valid {
+            background: linear-gradient(45deg, #00A2FF, #0066CC);
+        }
+
+        .register-btn.valid:hover {
+            background: linear-gradient(45deg, #0088DD, #004499);
+        }
+
+        .error-message {
+            background: rgba(244, 67, 54, 0.1);
+            border: 1px solid #f44336;
+            color: #ff6b6b;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+            font-size: 0.9em;
+        }
+
+        .success-message {
+            background: rgba(76, 175, 80, 0.1);
+            border: 1px solid #4caf50;
+            color: #4caf50;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: none;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 480px) {
+            .register-container {
+                padding: 30px 20px;
+                margin: 20px;
+            }
+            
+            .date-group {
+                flex-direction: column;
+            }
+            
+            .gender-group {
+                flex-direction: column;
+            }
+            
+            .gender-option::before {
+                display: none;
+            }
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #333;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #666;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #888;
+        }
